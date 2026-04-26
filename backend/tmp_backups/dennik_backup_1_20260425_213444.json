@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "created_at": "2026-04-25T21:34:44.343034"
+  },
+  "data": {
+    "categories": [
+      {
+        "name": "Electronic",
+        "color": "#020203"
+      },
+      {
+        "name": "Andora",
+        "color": "#13430a"
+      }
+    ],
+    "templates": [],
+    "entries": [
+      {
+        "title": "hello",
+        "content": "Hello no ",
+        "created_at": "2026-04-25T20:19:43.402493",
+        "updated_at": "2026-04-25T20:57:24.469506",
+        "category_name": null,
+        "template_name": null,
+        "reminders": []
+      },
+      {
+        "title": "Nápad na projekt",
+        "content": "Názov projektu: [NÁZOV]\n\nCieľ projektu:\n\n\nKľúčové kroky:\n1.\n2.\n3.\n\nPotrebné zdroje:\n\n\nDeadline:\n\nPoznámky:\n",
+        "created_at": "2026-04-25T21:26:42.685124",
+        "updated_at": "2026-04-25T21:26:42.685129",
+        "category_name": null,
+        "template_name": null,
+        "reminders": []
+      }
+    ]
+  }
+}
